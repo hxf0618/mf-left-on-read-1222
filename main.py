@@ -1,4 +1,5 @@
 """Funniest one-sentence excuse for leaving someone on read (limit: 240).
+Revision: re-checked the winner against the gate after a local run.
 
 Eight candidates, scored 1-5 each on scene specificity (S), voice (V),
 and ending twist (T). Highest total wins.
